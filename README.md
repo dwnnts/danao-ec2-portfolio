@@ -17,8 +17,7 @@ Started nginx and enabled it on boot with systemctl
 Deployed HTML to /usr/share/nginx/html/index.html
 Debugged connectivity: resolved Public IP changes and firewall rules
 Screenshot
-   Screenshot [Upload your screenshot next]
-
+      Screenshot [Upload your screenshot next]
 Future Improvements
  Attach Elastic IP for static address
  Add custom domain + HTTPS with Let's Encrypt
